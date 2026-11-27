@@ -1,0 +1,24 @@
+JARDIM DA FLORA, JOGO STXBP1 (PT e EN)
+
+1. TROQUE O ENDEREÇO PROVISÓRIO
+Em quatro arquivos, localizar e substituir
+   https://SEU-DOMINIO.com.br
+pelo endereço real do site (com https:// e sem barra no final). Arquivos:
+   index.html
+   en/index.html
+   robots.txt
+   sitemap.xml
+Esse endereço aparece em canonical, hreflang, imagem de compartilhamento (WhatsApp, Instagram, LinkedIn) e dados estruturados.
+
+2. SUBA TUDO PARA O FTP, mantendo as pastas
+   index.html            versão em português (raiz do site)
+   en/index.html         versão em inglês (endereço /en/)
+   assets/               fotos, logos, fontes e imagens de compartilhamento
+   favicon.svg, apple-touch-icon.png, robots.txt, sitemap.xml
+
+3. DEPOIS DE PUBLICAR
+   a) Google Search Console: adicionar o site e enviar o sitemap.xml.
+   b) Bing Webmaster Tools: importar o site do Search Console.
+   c) Testar o compartilhamento: colar o link no WhatsApp e conferir título e imagem.
+   d) Colocar o link no perfil do Instagram @ojardimdaflora e pedir link para o site em stxbp1disorders.org e unanimo.studio.
+   e) Servir o site por HTTPS (necessário também para o botão de copiar o Pix).
